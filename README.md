@@ -27,11 +27,11 @@ python code/examples/generation.py
 python code/scripts/benchmark.py internal --check
 ```
 
-The generation example uses synthetic inputs; Fig. 2 evaluation uses saved scores. Full-data commands are in the [reproduction guide](code/docs/REPRODUCTION.md).
+The generation example uses synthetic inputs. The internal reaction benchmark uses saved scores. See the [reproduction guide](code/docs/REPRODUCTION.md) for full-data commands.
 
 ## Data downloads
 
-Full data: [v1.0.0](https://github.com/Selenefreeze/BioRxnGen/releases/tag/v1.0.0). Examples and saved-score evaluation require no downloads.
+Core code and bulk data archives are available in [v1.0.0](https://github.com/Selenefreeze/BioRxnGen/releases/tag/v1.0.0). The [Fig. 2d benchmark archive](https://github.com/Selenefreeze/BioRxnGen/tree/c62cf5533c9cd573eb3029b44e1a7ce471f27bd7/benchmarks/defined_communities) provides inputs, run records and reproduction instructions. Examples and the saved-score check require no downloads.
 
 | Archive | Contents | Size |
 |---|---|---:|
